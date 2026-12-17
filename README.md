@@ -57,4 +57,6 @@ Le robot se déplace dans 4 directions, donc `h` ne surestime jamais la distance
 
 ## 👥 Auteurs
 
-Adapté par **Mohamed Amine Rafrafi**, d'après un projet de Nouira Mohamed et Srairi Youssef.
+Développé et amélioré par **Mohamed Amine Rafrafi**.
+
+Version initiale : Nouira Mohamed et Srairi Youssef.
